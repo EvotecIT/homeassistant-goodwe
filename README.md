@@ -224,3 +224,11 @@ The `inverter_scan.py` script can be used to discover inverter(s) on your local 
 - https://github.com/marcelblijleven/goodwe
 - https://www.photovoltaikforum.com/core/attachment/342066-bluetooth-firmware-update-string-storage-de-v002-pdf/
 - https://github.com/robbinjanssen/home-assistant-omnik-inverter
+
+### Support diagnostics
+
+Download diagnostics from the integration entry before reloading. The report shows
+software versions, the effective polling interval and the last update result. A cached
+snapshot can outlive a failed update. Error details are limited to the exception type.
+Review the report before sharing it. The export uses cached inverter metadata and
+no longer probes Modbus settings or includes the full configuration.
